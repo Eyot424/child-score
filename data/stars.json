@@ -1663,6 +1663,22 @@
       "bonus": 0,
       "bonusSun": false,
       "at": "2026-11-29T11:24:49.170Z"
+    },
+    "2026-11-24": {
+      "slots": {
+        "teeth": true,
+        "sleep": true,
+        "study": true,
+        "chore": false,
+        "temper": true,
+        "meal": true
+      },
+      "tantrum": false,
+      "meltdown": false,
+      "hit": false,
+      "bonus": 0,
+      "bonusSun": false,
+      "at": "2026-11-29T11:24:52.866Z"
     }
   },
   "ledger": [
@@ -2575,6 +2591,6 @@
     "trip": 0
   },
   "meta": {
-    "savedAt": "2026-11-29T11:24:49.170Z"
+    "savedAt": "2026-11-29T11:24:52.866Z"
   }
 }
