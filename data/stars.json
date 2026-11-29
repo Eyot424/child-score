@@ -1699,7 +1699,7 @@
     "2026-11-26": {
       "slots": {
         "teeth": true,
-        "sleep": true,
+        "sleep": false,
         "study": true,
         "chore": false,
         "temper": true,
@@ -1710,7 +1710,7 @@
       "hit": false,
       "bonus": 0,
       "bonusSun": false,
-      "at": "2026-11-29T11:24:57.763Z"
+      "at": "2026-11-29T11:25:10.160Z"
     },
     "2026-11-27": {
       "slots": {
@@ -2639,6 +2639,6 @@
     "trip": 0
   },
   "meta": {
-    "savedAt": "2026-11-29T11:25:00.227Z"
+    "savedAt": "2026-11-29T11:25:10.160Z"
   }
 }
