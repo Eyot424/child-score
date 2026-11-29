@@ -1754,11 +1754,11 @@
         "meal": false
       },
       "tantrum": false,
-      "meltdown": false,
+      "meltdown": true,
       "hit": false,
       "bonus": 0,
       "bonusSun": false,
-      "at": "2026-11-29T11:25:29.446Z"
+      "at": "2026-11-29T11:25:31.591Z"
     }
   },
   "ledger": [
@@ -2671,6 +2671,6 @@
     "trip": 0
   },
   "meta": {
-    "savedAt": "2026-11-29T11:25:29.446Z"
+    "savedAt": "2026-11-29T11:25:31.591Z"
   }
 }
